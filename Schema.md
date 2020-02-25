@@ -32,7 +32,7 @@
 
 ## Breweries/Bars
 
-| column name       | data type | details                   |
+| **column name **      | **data type** | **details **                  |
 |-------------------|-----------|---------------------------|
 | id                | integer   | not null, primary key     |
 | name              | string    | not null, indexed, unique |
@@ -43,6 +43,7 @@
 | country           | string    | not null, indexed         |
 | zip_code          | string    | not null, indexed         |
 | hours             | string    | not null, indexed         |
+| phone_number      | string    | not null, indexed         |
 | distribution      | string    | not null                  |
 | total_check-ins   | integer   | not null                  |
 | unique_check-ins  | integer   | not null                  |
