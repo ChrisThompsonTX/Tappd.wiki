@@ -3,9 +3,9 @@
 
 ## users
 
-| **column name **    | **data type** | **details**                   |
+| **column name **| **data type** | **details**           |
 |-----------------|-----------|---------------------------|
-| id              | int       | not null, primary key     |
+| id              | integer   | not null, primary key     |
 | username        | string    | not null, indexed, unique |
 | email           | string    | not null, indexed, unique |
 | password_digest | string    | not null                  |
@@ -17,4 +17,96 @@
 * index on session_token, unique: true
 
 ## Check-ins/ Reviews
+
+| **column name** | **data type** | **details**               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| rating      | integer   | not null              |
+| body        | string    | not null              |
+| location    | string    | not null              |
+| author_id   | integer   | not null, indexed     |
+
+* author_id references users
+* index on :author_id, unique: true
+* active storage association for images of beers/ breweries
+
+## Breweries/Bars
+
+| column name       | data type | details                   |
+|-------------------|-----------|---------------------------|
+| id                | integer   | not null, primary key     |
+| name              | string    | not null, indexed, unique |
+| address_1         | string    | not null, indexed         |
+| address_2         | string    | not null, indexed         |
+| city              | string    | not null, indexed         |
+| state             | string    | not null, indexed         |
+| country           | string    | not null, indexed         |
+| zip_code          | string    | not null, indexed         |
+| hours             | string    | not null, indexed         |
+| distribution      | string    | not null                  |
+| total_check-ins   | integer   | not null                  |
+| unique_check-ins  | integer   | not null                  |
+| monthly_check-ins | integer   | not null                  |
+| rating            | integer   | not null                  |
+| number_of_ratings | integer   | not null                  |
+| number_of_beers   | integer   | not null                  |
+| managed           | boolean   | not null                  |
+| description       | string    | not null                  |
+| instagram         | string    |                           |
+| twitter           | string    |                           |
+| facebook          | string    |                           |
+| website           | string    |                           |
+
+* Hours may need to be a separate table?
+
+## Beers
+
+| column name       | data type | details                   |
+|-------------------|-----------|---------------------------|
+| id                | integer   | not null, primary key     |
+| name              | string    | not null, indexed, unique |
+| brewery_id        | integer   | not null                  |
+| style             | string    | not null                  |
+| total_check-ins   | integer   | not null                  |
+| unique_check-ins  | integer   | not null                  |
+| monthly_check-ins | integer   | not null                  |
+| rating            | integer   | not null                  |
+| number_of_ratings | integer   | not null                  |
+| description       | string    | not null                  |
+| abv               | integer   | not null                  |
+| ibu               | integer   | not null                  |
+
+## Friends
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, indexed, primary key |
+| user_id     | integer   | not null, indexed              |
+| friend_id   | integer   | not null, indexed              |
+
+## Brewery/Bar Likes
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, indexed, primary key |
+| user_id     | integer   | not null                       |
+| business_id | integer   | not null                       |
+
+## Beer Likes
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, indexed, primary key |
+| user_id     | integer   | not null                       |
+| beer_id     | integer   | not null                       |
+
+## Images
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, indexed, primary key |
+| img_id      | integer   | not null                       |
+| author_id   | integer   | not null                       |
+| business_id | integer   | not null                       |
+| beer_id     | integer   | not null                       |
 
