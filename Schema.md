@@ -1,9 +1,7 @@
 # Database Schema
 
-***
 
 ## users
-***
 
 | **column name **    | **data type** | **details**                   |
 |-----------------|-----------|---------------------------|
@@ -19,5 +17,4 @@
 * index on session_token, unique: true
 
 ## Check-ins/ Reviews
-***
 
