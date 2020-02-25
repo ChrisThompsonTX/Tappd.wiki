@@ -24,6 +24,7 @@
 | rating      | integer   | not null              |
 | body        | string    | not null              |
 | location    | string    | not null              |
+| beer_id     | string    | not null              |
 | author_id   | integer   | not null, indexed     |
 
 * author_id references users
@@ -42,7 +43,7 @@
 | state             | string    | not null, indexed         |
 | country           | string    | not null, indexed         |
 | zip_code          | string    | not null, indexed         |
-| hours             | string    | not null, indexed         |
+| hours_id          | string    | not null, indexed         |
 | phone_number      | string    | not null, indexed         |
 | distribution      | string    | not null                  |
 | total_check-ins   | integer   | not null                  |
@@ -111,3 +112,19 @@
 | business_id | integer   | not null                       |
 | beer_id     | integer   | not null                       |
 
+## Hours
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, indexed, primary key |
+| day         | integer   | not null                       |
+| start       | integer   | not null                       |
+| end         | integer   | not null                       |
+
+## Business Hours
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, indexed, primary key |
+| business_id | integer   | not null                       |
+| hours_id    | integer   | not null                       |
