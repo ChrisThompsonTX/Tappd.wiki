@@ -1,3 +1,7 @@
+[Home](https://github.com/ChrisThompsonTX/Tappd/wiki) | [Schema](https://github.com/ChrisThompsonTX/Tappd/wiki/Schema) | [Sample State](https://github.com/ChrisThompsonTX/Tappd/wiki/Sample-State) | [MVP list](https://github.com/ChrisThompsonTX/Tappd/wiki/MVP-List)
+
+***
+
 Tappd, a Untappd clone, is a review website that allows users to publicly share, rate, and log checkins that can be viewed and liked by other users
 
 ###  1. Hosting on Heroku (1 Day, )
