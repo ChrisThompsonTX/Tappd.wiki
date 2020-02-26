@@ -63,7 +63,7 @@
 | facebook          | string    |                           |
 | website           | string    |                           |
 
-* Hours may need to be a separate table?
+* hours_id references business hours joins table
 
 ## Beers
 
@@ -82,13 +82,17 @@
 | abv               | integer   | not null                  |
 | ibu               | integer   | not null                  |
 
+* brewery_id references breweries/bars id
+
 ## Friends
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, indexed, primary key |
 | user_id     | integer   | not null, indexed              |
-| friend_id   | integer   | not null, indexed              |
+| user_id     | integer   | not null, indexed              |
+
+* user_id references Users id
 
 ## Brewery/Bar Likes
 
@@ -97,6 +101,9 @@
 | id          | integer   | not null, indexed, primary key |
 | user_id     | integer   | not null                       |
 | business_id | integer   | not null                       |
+
+* user_id references Users id
+* business_id references breweries id
 
 ## Beer Likes
 
