@@ -13,7 +13,7 @@
 | ```username```        | string    | not null, indexed, unique |
 | ```email```           | string    | not null, indexed, unique |
 | ```password_digest``` | string    | not null                  |
-| ```session_token```   | string    | not null, indexed, unique |
+| ```session_token```   | string    | not null                  |
 | ```created_at```      | datetime  | not null                  |
 | ```updated_at```      | datetime  | not null                  |
 * index on ```username```, ```unique: true```
@@ -28,11 +28,11 @@
 | ```rating```      | integer   | not null              |
 | ```body```        | string    | not null              |
 | ```location```    | string    | not null              |
-| ```beer_id```     | string    | not null              |
+| ```beer_id```     | string    | not null, foreign key |
 | ```author_id```   | integer   | not null, indexed     |
 
-* author_id references users
-* index on :author_id, unique: true
+* ```author_id``` references users
+* index on ```:author_id```, ```unique: true``
 * active storage association for images of beers/ breweries
 
 ## ```Breweries/Bars```
@@ -61,15 +61,13 @@
 | ```facebook```          | string    |                           |
 | ```website```           | string    |                           |
 
-* ```hours_id``` references business hours joins table
-
 ## ```Beers```
 
 | column name       | data type | details                   |
 |-------------------|-----------|---------------------------|
 | ```id```                | integer   | not null, primary key     |
 | ```name```              | string    | not null, indexed, unique |
-| ```brewery_id```        | integer   | not null                  |
+| ```brewery_id```        | integer   | not null, foreign key     |
 | ```style```             | string    | not null                  |
 | ```total_checkins```    | integer   | not null                  |
 | ```unique_checkins```   | integer   | not null                  |
@@ -87,8 +85,8 @@
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | ```id```          | integer   | not null, indexed, primary key |
-| ```user_id```     | integer   | not null, indexed              |
-| ```user_id```     | integer   | not null, indexed              |
+| ```user_id```     | integer   | not null, indexed, foreign key |
+| ```user_id```     | integer   | not null, indexed, foreign key |
 
 * ```user_id``` references Users id
 
@@ -97,8 +95,8 @@
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | ```id```          | integer   | not null, indexed, primary key |
-| ```user_id```     | integer   | not null                       |
-| ```business_id``` | integer   | not null                       |
+| ```user_id```     | integer   | not null, foreign key          |
+| ```business_id``` | integer   | not null, foreign key          |
 
 * ```user_id``` references Users id
 * ```business_id``` references breweries id
@@ -108,18 +106,11 @@
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | ```id```          | integer   | not null, indexed, primary key |
-| ```user_id```     | integer   | not null                       |
-| ```beer_id```     | integer   | not null                       |
+| ```user_id```     | integer   | not null, foreign key          |
+| ```beer_id```     | integer   | not null, foreign key          |
 
-## ```Images```
-
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| ```id```          | integer   | not null, indexed, primary key |
-| ```img_id```      | integer   | not null                       |
-| ```author_id```   | integer   | not null                       |
-| ```business_id``` | integer   | not null                       |
-| ```beer_id```     | integer   | not null                       |
+* ```user_id``` references the Users id
+* ```beer_id``` references the Beer id
 
 ## ```Hours```
 
