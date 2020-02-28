@@ -4,7 +4,7 @@
 
 Welcome to Tappd, a Untappd beer and brewery rating app!
 
-# Visit Tappd!
+## [Visit Tappd!](https://www.untappd.com)
 
 ## Tappd Design Documents
 * [Schema](https://github.com/ChrisThompsonTX/Tappd/wiki/Schema)
