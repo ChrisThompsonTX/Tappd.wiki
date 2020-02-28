@@ -5,7 +5,7 @@
 # Database Schema
 
 
-## ```Users```
+## ```users```
 
 | **column name **| **data type** | **details**           |
 |-----------------|-----------|---------------------------|
@@ -20,7 +20,7 @@
 * index on ```email```, ```unique:true```
 * index on ```session_token```, ```unique: true```
 
-## ```Check-ins/ Reviews```
+## ```reviews```
 
 | **column name** | **data type** | **details**               |
 |-------------|-----------|-----------------------|
@@ -35,7 +35,7 @@
 * index on ```:author_id```, ```unique: true``
 * active storage association for images of beers/ breweries
 
-## ```Breweries/Bars```
+## ```brewery_bars```
 
 | **column name **      | **data type** | **details **                  |
 |-------------------|-----------|---------------------------|
@@ -61,9 +61,9 @@
 | ```facebook```          | string    |                           |
 | ```website```           | string    |                           |
 
-## ```Beers```
+## ```beers```
 
-| column name       | data type | details                   |
+| **column name**       | **data type** | **details**                   |
 |-------------------|-----------|---------------------------|
 | ```id```                | integer   | not null, primary key     |
 | ```name```              | string    | not null, indexed, unique |
@@ -80,9 +80,9 @@
 
 * ```brewery_id``` references breweries/bars id
 
-## ```Friends```
+## ```friends```
 
-| column name | data type | details                        |
+| **column name** | **data type** | **details**                        |
 |-------------|-----------|--------------------------------|
 | ```id```          | integer   | not null, indexed, primary key |
 | ```user_id```     | integer   | not null, indexed, foreign key |
@@ -90,9 +90,9 @@
 
 * ```user_id``` references Users id
 
-## ```Brewery/Bar Likes```
+## ```brewery_bar_likes```
 
-| column name | data type | details                        |
+| **column name** | **data type** | **details**                        |
 |-------------|-----------|--------------------------------|
 | ```id```          | integer   | not null, indexed, primary key |
 | ```user_id```     | integer   | not null, foreign key          |
@@ -101,9 +101,9 @@
 * ```user_id``` references Users id
 * ```business_id``` references breweries id
 
-## ```Beer Likes```
+## ```beer_likes```
 
-| column name | data type | details                        |
+| **column name** | **data type** | **details**                        |
 |-------------|-----------|--------------------------------|
 | ```id```          | integer   | not null, indexed, primary key |
 | ```user_id```     | integer   | not null, foreign key          |
@@ -112,9 +112,9 @@
 * ```user_id``` references the Users id
 * ```beer_id``` references the Beer id
 
-## ```Hours```
+## ```hours```
 
-| column name | data type | details                        |
+| **column name** | **data type** | **details**                        |
 |-------------|-----------|--------------------------------|
 | ```id```          | integer   | not null, indexed, primary key |
 | ```location_id``` | integer   | not null, indexed, primary key |
