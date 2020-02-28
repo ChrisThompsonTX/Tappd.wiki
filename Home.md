@@ -2,7 +2,7 @@
 
 ***
 
-Welcome to Tappd, a Untappd beer and brewery rating app!
+Welcome to Tappd, a Untappd beer and brewery rating app clone!
 
 ## [Visit Tappd!](https://www.untappd.com)
 
