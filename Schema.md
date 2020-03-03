@@ -42,12 +42,7 @@
 | ```city```              | string    | not null, indexed         |
 | ```state```             | string    | not null, indexed         |
 | ```country```           | string    | not null, indexed         |
-| ```zip_code```          | string    | not null, indexed         |
-| ```phone_number```      | string    | not null, indexed         |
-| ```distribution```      | string    | not null                  |
 | ```total_check-ins```   | integer   | not null                  |
-| ```unique_check-ins```  | integer   | not null                  |
-| ```monthly_check-ins``` | integer   | not null                  |
 | ```rating```            | integer   | not null                  |
 | ```number_of_ratings``` | integer   | not null                  |
 | ```number_of_beers```   | integer   | not null                  |
