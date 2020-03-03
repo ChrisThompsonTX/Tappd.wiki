@@ -14,6 +14,7 @@ Tappd, a Untappd clone, is a review website that allows users to publicly share,
 * Users can view a specific User/Beer/Brewery/Bar Show page
 * Users can view an index page which will show a feed of all checkins
 * Users can create/edit new beers/breweries not originally in app
+* Users can delete a previously review
 * Setup AWS for hosting uploaded images
 ### 4. Checkins/Reviews(2 days)
 * Logged in Users can add a rating, comment and checkin a beer.
