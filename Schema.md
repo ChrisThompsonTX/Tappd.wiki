@@ -24,7 +24,6 @@
 | ```id```          | integer   | not null, primary key |
 | ```rating```      | integer   | not null              |
 | ```body```        | string    | not null              |
-| ```location```    | string    | not null              |
 | ```beer_id```     | string    | not null, foreign key |
 | ```author_id```   | integer   | not null, indexed     |
 
@@ -71,16 +70,6 @@
 | ```ibu```               | integer   | not null                  |
 
 * ```brewery_id``` references breweries/bars id
-
-## ```friends```
-
-| **column name** | **data type** | **details**                        |
-|-------------|-----------|--------------------------------|
-| ```id```          | integer   | not null, indexed, primary key |
-| ```user_id```     | integer   | not null, indexed, foreign key |
-| ```user_id```     | integer   | not null, indexed, foreign key |
-
-* ```user_id``` references Users id
 
 ## ```brewery_bar_likes```
 
