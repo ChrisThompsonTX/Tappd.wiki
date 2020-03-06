@@ -4,7 +4,7 @@
 
 Welcome to Tappd, a Untappd beer and brewery rating app clone!
 
-## [Visit Tappd!](https://www.youtube.com/watch?v=5b2ykHB8Vjk)
+## [Visit Tappd!](https://tappd-ct.herokuapp.com/#/)
 
 ## Tappd Design Documents
 * [Schema](https://github.com/ChrisThompsonTX/Tappd/wiki/Schema)
