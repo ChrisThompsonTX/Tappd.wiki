@@ -60,11 +60,7 @@
 | ```name```              | string    | not null, indexed, unique |
 | ```brewery_id```        | integer   | not null, foreign key     |
 | ```style```             | string    | not null                  |
-| ```total_checkins```    | integer   | not null                  |
-| ```unique_checkins```   | integer   | not null                  |
-| ```monthly_checkins```  | integer   | not null                  |
 | ```rating```            | integer   | not null                  |
-| ```number_of_ratings``` | integer   | not null                  |
 | ```description```       | string    | not null                  |
 | ```abv```               | integer   | not null                  |
 | ```ibu```               | integer   | not null                  |
